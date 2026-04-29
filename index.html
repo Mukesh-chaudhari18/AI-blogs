@@ -9,9 +9,31 @@
 <body>
   <header class="site-header">
     <div class="container">
-      <p class="eyebrow">Daily AI Insights</p>
+      <div class="header-top">
+        <p class="eyebrow">Daily AI Insights</p>
+        <nav class="nav-menu">
+          <a href="#home">Home</a>
+          <a href="#categories">Categories</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
       <h1>AI Blogs for Every Day</h1>
       <p class="subtitle">Fresh, minimal, and easy-to-read updates on AI research, tools, and trends.</p>
+      
+      <div class="search-bar">
+        <input type="text" placeholder="Search blogs..." class="search-input" />
+        <button class="search-btn">Search</button>
+      </div>
+
+      <div class="category-filters">
+        <span class="filter-label">Filter by:</span>
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="ethics">AI Ethics</button>
+        <button class="filter-btn" data-category="generative">Generative AI</button>
+        <button class="filter-btn" data-category="tools">AI Tools</button>
+        <button class="filter-btn" data-category="ml">Machine Learning</button>
+      </div>
     </div>
   </header>
 
